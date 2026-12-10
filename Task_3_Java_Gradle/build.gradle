@@ -1,0 +1,38 @@
+
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.codealpha'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = 'com.codealpha.App'
+}
+jar {
+    manifest {
+        attributes(
+            'Main-Class': 'com.codealpha.App'
+        )
+    }
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

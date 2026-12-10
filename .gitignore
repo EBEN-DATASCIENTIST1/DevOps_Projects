@@ -1,0 +1,22 @@
+# Environment variables and secrets
+**/.env
+**/.env.*
+**/agent/.secret
+
+# Jenkins data
+**/jenkins_home/
+
+# Gradle generated files
+**/.gradle/
+**/build/
+**/*.class
+**/*.log
+
+# IDE files
+**/.idea/
+**/.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
